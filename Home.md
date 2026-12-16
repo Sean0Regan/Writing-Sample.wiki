@@ -1,6 +1,7 @@
 # Heading 1
 
 Welcome to the Writing-Sample wiki!
+[Email Me Here](mailto:so.regan614@gmail.com)
 
 ## Heading 2
 

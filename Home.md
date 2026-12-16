@@ -15,5 +15,4 @@ Welcome to the Writing-Sample wiki!
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ### Heading 3
-
-
+![alt](https://github.com/Sean0Regan/Writing-Sample/blob/6322dfb878a2e07956b62fdf2c9028b85cd5bec7/Hohenzollern-Castle.jpg)
